@@ -1,0 +1,151 @@
+
+
+.latest-container{
+    max-width: 1200px;
+    margin: 0 auto;
+    margin-top: 4rem;
+}
+
+.latest-header{
+    margin-top: 8rem;
+    margin-bottom: 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.latest-title{
+    font-size: 4rem;
+    font-weight: bold;
+    font-family: Georgia, serif;
+}
+
+.latest-filters ul{
+    display: flex;
+    list-style: none;
+    padding: 0;
+}
+
+.latest-filters li{
+    margin-left: 1rem;
+    cursor: pointer;
+    list-style: none;
+    text-decoration: none;
+    color: gray;
+    font: bold;
+    gap:2rem;
+}
+
+.latest-filters li :active{
+    color:red;
+}
+
+.latest-products {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+
+.latest-product {
+   
+    overflow: hidden;
+    transition: transform 0.3s;
+ 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 8rem;
+   
+}
+
+.latest-product:hover {
+    transform: translateY(-5px);
+}
+
+.latest-product-label {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    background-color: rgba(220, 40, 40, 0.8);
+    padding: 1rem 1rem;
+    border-radius: 50px;
+    font-size: 2rem;
+    font-weight: bold;
+    color: white;
+}
+
+.latest-product-image {
+     position: relative;
+        background-color: rgb(167, 207, 210);
+        border-radius: 50px;
+      
+        overflow: hidden;
+}
+
+.latest-product-image img {
+    width: 100%;
+    height: auto;
+    padding: 2.5rem;
+}
+
+.latest-product-info {
+    padding: 1rem;
+    margin-top: 2rem;
+    text-align: center;
+}
+
+.latest-product-info .latest-product-label {
+    font-size: 2rem;
+    margin: 0;
+    font-family: Georgia, serif;
+}
+
+.latest-product-info .latest-product-rating {
+    margin: 0.5rem 0;
+}
+
+.latest-product-info .latest-product-rating i {
+    color: gold;
+}
+
+.latest-product-info .latest-product-rating {
+    margin: 0.5rem 0;
+}
+
+.latest-product-info .latest-product-rating i {
+    color: gold;
+}
+
+
+.latest-product-info p {
+    margin: 0.5rem 0 0;
+    color: #080808;
+}
+
+.latest-product-info p span {
+    text-decoration: line-through;
+    color: red;
+}
+
+.latest-product-info h2 {
+    font-size: 2rem;
+    margin: 0;
+    font-family: Georgia, serif;
+}
+
+@media screen and (max-width: 768px) {
+    .latest-container {
+        padding: 0 1rem;
+    }
+    .latest-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+    .latest-filters ul {
+        flex-wrap: wrap;
+    }
+    
+}

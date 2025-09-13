@@ -1,0 +1,187 @@
+
+
+.category-container {
+    text-align: center;
+    justify-content: center;
+
+}
+
+.category-container h1 {
+    font-size: 4rem;
+    margin-bottom: 4rem;
+    color: black;
+    padding: 1rem;
+    margin-top: 4rem;
+    font-family: Georgia, serif;
+    font-weight: bold;
+}
+
+.category-sub {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    margin-top: 4rem;
+    gap: 1.5rem;
+}
+
+
+.category-item1 {
+    margin: 0 1rem;
+    background-color: #66b3be;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    padding: 1rem;
+}
+
+.category-item1 img {
+  width: 200px;
+    height: 200px;
+}
+
+
+.category-text {
+    text-align: start;
+}
+
+.category-item1 button {
+    padding: 0.5rem 1rem;
+    border: 1px solid transparent;
+    border-radius: 50px;
+    background-color: #e0cb53;
+    color: black;
+    cursor: pointer;
+    font: bold;
+    font-size: 2rem;
+}
+
+.category-item1 h2.category-title {
+     color: black;
+     font-size: 3rem;
+     font-family: Georgia, serif;
+    margin-bottom: 0.5rem;
+}
+
+.category-item1 h2.category-subtitle {
+    font-size: 2.5rem;
+    font-weight: normal;
+    color: rgb(45, 11, 239);
+    margin-bottom: 1rem;
+     font-family: "Story Script", sans-serif;
+     text-shadow: 2px 2px 2px white;
+     margin-top: -1rem;
+}
+
+.category-item1 button:hover {
+    background-color: #e9ae0e;
+}
+
+
+
+.category-item2 {
+    margin: 0 1rem;
+    background-color: pink;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    padding: 1rem;
+}
+
+.category-item2 img {
+    width: 200px;
+    height: 200px;
+}
+
+.category-text {
+    text-align: start;
+}
+
+.category-item2 button {
+    padding: 0.5rem 1rem;
+    border: 1px solid transparent;
+    border-radius: 50px;
+    background-color: #e0cb53;
+    color: black;
+    cursor: pointer;
+    font: bold;
+    font-size: 2rem;
+}
+
+.category-item2 h2.category-title {
+     color: black;
+     font-size: 3rem;
+     font-family: Georgia, serif;
+    margin-bottom: 0.5rem;
+}
+
+.category-item2 h2.category-subtitle {
+    font-size: 2.5rem;
+    font-weight: normal;
+    color: rgb(45, 11, 239);
+    margin-bottom: 1rem;
+     font-family: "Story Script", sans-serif;
+     text-shadow: 2px 2px 2px white;
+     margin-top: -1rem;
+}
+
+.category-item2 button:hover {
+    background-color: #e9ae0e;
+}
+
+
+.category-item3 {
+    margin: 0 1rem;
+    background-color: #66b3be;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    padding: 1rem;
+}
+
+.category-item3 img {
+    width: 200px;
+    height: 200px;
+}
+
+.category-text {
+    text-align: start;
+}
+
+.category-item3 button {
+    padding: 0.5rem 1rem;
+    border: 1px solid transparent;
+    border-radius: 50px;
+    background-color: #e0cb53;
+    color: black;
+    cursor: pointer;
+    font: bold;
+    font-size: 2rem;
+}
+
+.category-item3 h2.category-title {
+     color: black;
+     font-size: 3rem;
+     font-family: Georgia, serif;
+    margin-bottom: 0.5rem;
+}
+
+.category-item3 h2.category-subtitle {
+    font-size: 2.5rem;
+    font-weight: normal;
+    color: rgb(45, 11, 239);
+    margin-bottom: 1rem;
+     font-family: "Story Script", sans-serif;
+     text-shadow: 2px 2px 2px white;
+     margin-top: -1rem;
+}
+
+.category-item3 button:hover {
+    background-color: #e9ae0e;
+}

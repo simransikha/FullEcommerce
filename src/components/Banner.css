@@ -1,0 +1,204 @@
+.banner-section {
+    background-color: rgb(34, 191, 230);
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(to bottom, rgba(20, 211, 245, 0.8), rgba(28, 92, 242, 0.8)), url('banner-img.jpeg') no-repeat center center/cover;
+}
+
+.banner-container {
+    padding: 20px;
+    height:  100vh;
+    width: 100%;
+    text-align: center;
+    flex-wrap: wrap;
+    display: flex;
+  
+    justify-content: center;
+    align-items: center;
+    gap: 2.5rem;
+}
+
+
+.banner-image {
+    text-align: end;
+    overflow: hidden;
+    border-radius: 10px;
+    margin-bottom: 0;
+    opacity: 0;
+    transform: translateX(-40px);
+    transition: opacity 0.9s cubic-bezier(0.77,0,0.18,1), transform 0.5s cubic-bezier(0.77,0,0.18,1);
+}
+.banner-image.animate-in {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+
+.banner-image img {
+    max-width: 100%;
+    max-height: 90vh;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+}
+
+.banner-text {
+    text-align: start;
+    opacity: 0;
+    transform: translateX(80px);
+    transition: opacity 0.5s cubic-bezier(0.77,0,0.18,1), transform 0.9s cubic-bezier(0.77,0,0.18,1);
+}
+.banner-text.animate-in {
+    opacity: 1;
+    transform: translateX(0);
+}
+.banner-text .discount {
+    color: rgb(45, 11, 239);
+    font-size: 4rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+     font-family: "Story Script", sans-serif;
+}
+
+.banner-text .best-collection {
+    color: rgb(51, 50, 50);
+    font-size: 2.5rem;
+    font-weight: 300;
+    margin-top: 1rem;
+    font-family: Georgia, serif;
+}
+
+
+.banner-text h2 {
+    color: rgb(19, 18, 18);
+    font-size: 8rem;
+    font-weight: 700;
+    margin: 1rem 0;
+    font-family: Georgia, serif;
+}
+
+.banner-text button {
+    background-color: rgb(45, 11, 239);
+    color: white;
+    margin-top: 1rem;
+    border-radius: 50px;
+    padding: 1rem 2rem;
+    font-size: 1.5rem;
+    cursor: pointer;
+    font-weight: bold;
+    border: none;
+    transition: background-color 0.3s ease;
+}
+
+.banner-text button:hover {
+    background-color: rgb(7, 83, 123);
+    color: black;
+}
+
+@media screen and (max-width: 768px) {
+    .banner-container {}
+    .banner-image {
+        display: none !important;
+    }
+
+
+/* Mobile responsive styles */
+@media screen and (max-width: 720px) {
+    .banner-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 2rem;
+        padding: 18px 8px 24px 8px;
+        min-height: 100vh;
+        width: 100%;
+        text-align: center;
+    }
+    .banner-image {
+        width: 100%;
+        margin-bottom: 1.2rem;
+        text-align: center;
+    }
+    .banner-image img {
+        width: 100%;
+        aspect-ratio: 16/7;
+        max-height: 320px;
+        object-fit: contain;
+        border-radius: 12px;
+        box-shadow: 0 4px 16px rgba(0,0,0,0.10);
+        padding: 8px;
+    }
+    .banner-text {
+        width: 100%;
+        text-align: center;
+        padding: 0 14px;
+    }
+    .banner-text .discount {
+        font-size: 3rem;
+        margin-bottom: 1rem;
+        font-weight: bold;
+        color: rgb(45, 11, 239);
+    }
+    .banner-text .best-collection {
+        font-size: 1.7rem;
+        margin-top: 0.7rem;
+        color: rgb(51, 50, 50);
+        font-weight: 300;
+    }
+        .banner-image {
+                display: none !important; /* Animation still applies for desktop, hidden on mobile */
+        }
+    .banner-text h2 {
+        font-size: 4rem;
+        margin: 1rem 0;
+        color: rgb(19, 18, 18);
+        font-weight: 700;
+    }
+    .banner-text button {
+        font-size: 1.3rem;
+        padding: 0.8rem 1.5rem;
+        margin-top: 1rem;
+        border-radius: 50px;
+        background-color: rgb(45, 11, 239);
+        color: white;
+        font-weight: bold;
+        border: none;
+        transition: background-color 0.3s ease;
+        cursor: pointer;
+    }
+    .banner-section {
+        height: auto;
+        min-height: 320px;
+        background-position: center;
+        background-size: cover;
+        padding: 0;
+    }
+    }
+
+    /* Animations */
+    @keyframes bannerImageIn {
+        0% {
+            opacity: 0;
+            transform: translateX(-60px);
+        }
+        100% {
+            opacity: 1;
+            transform: translateX(0);
+        }
+    }
+
+    @keyframes bannerTextIn {
+        0% {
+            opacity: 0;
+            transform: translateX(60px);
+        }
+        100% {
+            opacity: 1;
+            transform: translateX(0);
+        }
+    }
+}
+
